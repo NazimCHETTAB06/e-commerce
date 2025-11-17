@@ -1,0 +1,9 @@
+{
+  "buildCommand": "npm run build:frontend",
+  "outputDirectory": ".next",
+  "framework": "nextjs",
+  "env": {
+    "NEXT_PUBLIC_API_URL": "https://api.yourdomain.com",
+    "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": "@stripe_pk"
+  }
+}

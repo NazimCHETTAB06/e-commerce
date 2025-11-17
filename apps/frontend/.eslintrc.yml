@@ -1,0 +1,29 @@
+# ESLint Configuration for Frontend
+
+extends:
+  - next/core-web-vitals
+  - eslint:recommended
+  - plugin:@typescript-eslint/recommended
+
+parser: "@typescript-eslint/parser"
+
+parserOptions:
+  ecmaVersion: 2020
+  sourceType: module
+
+plugins:
+  - "@typescript-eslint"
+  - react
+  - react-hooks
+
+rules:
+  "@typescript-eslint/explicit-function-return-types": warn
+  "@typescript-eslint/no-explicit-any": warn
+  react-hooks/rules-of-hooks: error
+  react-hooks/exhaustive-deps: warn
+  react/display-name: off
+
+env:
+  browser: true
+  es2020: true
+  node: true

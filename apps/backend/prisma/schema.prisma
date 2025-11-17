@@ -1,0 +1,210 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  CLIENT
+  ADMIN
+}
+
+enum OrderStatus {
+  PENDING
+  PAID
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+// Utilisateur
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  firstName String
+  lastName  String
+  role      UserRole @default(CLIENT)
+  
+  // Relations
+  addresses Address[]
+  orders    Order[]
+  reviews   Review[]
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Adresse
+model Address {
+  id       String @id @default(cuid())
+  street   String
+  city     String
+  state    String
+  zipCode  String
+  country  String
+  isDefault Boolean @default(false)
+  
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  orders Order[]
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Catégorie de produit
+model Category {
+  id          String    @id @default(cuid())
+  name        String    @unique
+  slug        String    @unique
+  description String?
+  image       String?
+  
+  products Product[]
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+// Produit
+model Product {
+  id          String   @id @default(cuid())
+  name        String
+  slug        String   @unique
+  description String
+  price       Float
+  image       String
+  images      String[]
+  stock       Int
+  minStock    Int      @default(5)
+  maxStock    Int      @default(1000)
+  
+  // Classification
+  categoryId String
+  category   Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+  
+  // Attributs SEO
+  sku         String   @unique
+  weight      Float?
+  dimensions  String?
+  
+  // Relations
+  orderItems  OrderItem[]
+  reviews     Review[]
+  inventory   Inventory[]
+  
+  isActive Boolean @default(true)
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@index([categoryId])
+  @@index([slug])
+}
+
+// Inventaire / Stock
+model Inventory {
+  id        String @id @default(cuid())
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  
+  quantity    Int
+  warehouseLocation String?
+  lastRestocked DateTime?
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@unique([productId])
+}
+
+// Commande
+model Order {
+  id          String      @id @default(cuid())
+  orderNumber String      @unique
+  
+  userId String
+  user   User   @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  status      OrderStatus @default(PENDING)
+  
+  // Prix
+  subtotal    Float
+  tax         Float
+  shippingCost Float
+  total       Float
+  
+  // Adresse de livraison
+  addressId String
+  address   Address @relation(fields: [addressId], references: [id])
+  
+  // Items
+  items OrderItem[]
+  
+  // Paiement Stripe
+  stripePaymentIntentId String?
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@index([userId])
+  @@index([status])
+}
+
+// Détail de commande
+model OrderItem {
+  id        String @id @default(cuid())
+  orderId   String
+  order     Order  @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  
+  productId String
+  product   Product @relation(fields: [productId], references: [id])
+  
+  quantity  Int
+  price     Float
+  
+  createdAt DateTime @default(now())
+}
+
+// Avis / Revue
+model Review {
+  id        String @id @default(cuid())
+  
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  
+  userId String
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  
+  rating Int // 1-5
+  title  String
+  comment String?
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  @@unique([productId, userId])
+}
+
+// Prédiction de stock
+model StockPrediction {
+  id        String @id @default(cuid())
+  productId String
+  
+  predictedDemand Int
+  recommendedStock Int
+  confidenceScore Float
+  
+  forecastDate DateTime
+  
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
