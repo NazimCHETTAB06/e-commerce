@@ -28,7 +28,7 @@
 ### Option 1: Docker (Recommandée)
 ```bash
 # 1. Cloner
-git clone https://github.com/chettab-nazim/ecommerce-platform.git
+git clone https://github.com/NazimCHETTAB06/ecommerce-platform.git
 cd ecommerce-platform
 
 # 2. Configurer
@@ -219,9 +219,9 @@ Ce projet démontre:
 ## 📞 Support & Contact
 
 **Développeur:** CHETTAB Nazim
-- 📧 **Email:** chettab.nazim@example.com
-- 🐙 **GitHub:** [@chettab-nazim](https://github.com/chettab-nazim)
-- 💼 **LinkedIn:** [CHETTAB Nazim](https://linkedin.com/in/chettab-nazim)
+- 📧 **Email:** n_chettab@estin.dz
+- 🐙 **GitHub:** [@NazimCHETTAB06](https://github.com/NazimCHETTAB06)
+- 💼 **LinkedIn:** [CHETTAB Nazim](https://linkedin.com/in/NazimCHETTAB06)
 
 ---
 
@@ -269,3 +269,5 @@ Voir [LICENSE](LICENSE) pour détails
 **Fait avec ❤️ par CHETTAB Nazim**
 
 *Last updated: 17 November 2024*
+
+

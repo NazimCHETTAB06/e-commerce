@@ -311,9 +311,9 @@ Contribution:
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
 👨‍💻 Developer: CHETTAB Nazim
-📧 Email:     chettab.nazim@example.com
-🐙 GitHub:    @chettab-nazim
-💼 LinkedIn:  linkedin.com/in/chettab-nazim
+📧 Email:     n_chettab@estin.dz
+🐙 GitHub:    @NazimCHETTAB06
+💼 LinkedIn:  linkedin.com/in/NazimCHETTAB06
 
 Questions? Check the docs or create an issue on GitHub!
 
@@ -332,3 +332,5 @@ Ready for production deployment! 🚀
 
 ═══════════════════════════════════════════════════════════════════
 `);
+
+

@@ -336,8 +336,10 @@ bash scripts/deploy.sh
 
 **Développé avec ❤️ par CHETTAB Nazim**
 
-Pour des questions ou suggestions: chettab.nazim@example.com
+Pour des questions ou suggestions: n_chettab@estin.dz
 
 ---
 
 *Dernier update: 17 Novembre 2024*
+
+

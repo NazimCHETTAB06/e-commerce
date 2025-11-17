@@ -27,7 +27,7 @@ La méthode la plus simple et recommandée.
 ### 1. Cloner le repository
 
 ```bash
-git clone https://github.com/chettab-nazim/ecommerce-platform.git
+git clone https://github.com/NazimCHETTAB06/ecommerce-platform.git
 cd ecommerce-platform
 ```
 
@@ -94,7 +94,7 @@ curl http://localhost:3001/api/products
 ### 1. Cloner et configurer
 
 ```bash
-git clone https://github.com/chettab-nazim/ecommerce-platform.git
+git clone https://github.com/NazimCHETTAB06/ecommerce-platform.git
 cd ecommerce-platform
 cp .env.example .env.local
 ```
@@ -403,7 +403,9 @@ CLIENT:
 ## Support
 
 - 📧 Email: support@ecommerce.com
-- 💬 GitHub Issues: https://github.com/chettab-nazim/ecommerce-platform/issues
+- 💬 GitHub Issues: https://github.com/NazimCHETTAB06/ecommerce-platform/issues
 - 📖 Documentation: Voir le README.md
 
 Bon développement! 🚀
+
+

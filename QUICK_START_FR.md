@@ -142,3 +142,5 @@ Et c'est tout! 🚀
 **Besoin d'aide?** Lisez `READY_FOR_GITHUB.md` (guide complet).
 
 Made with ❤️ by CHETTAB Nazim
+
+

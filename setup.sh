@@ -127,9 +127,9 @@ echo ""
 # Support
 echo "💬 === Support & Contact ==="
 echo ""
-echo "GitHub: https://github.com/chettab-nazim"
-echo "Email: chettab.nazim@example.com"
-echo "LinkedIn: https://linkedin.com/in/chettab-nazim"
+echo "GitHub: https://github.com/NazimCHETTAB06"
+echo "Email: n_chettab@estin.dz"
+echo "LinkedIn: https://linkedin.com/in/NazimCHETTAB06"
 echo ""
 
 # Fin
@@ -142,3 +142,5 @@ echo "3. Ouvrir http://localhost:3000"
 echo ""
 echo "Bon développement! 🚀"
 echo ""
+
+

@@ -51,3 +51,5 @@ EOF
 
 echo "✅ Déploiement terminé avec succès!"
 echo "Version déployée: $VERSION"
+
+

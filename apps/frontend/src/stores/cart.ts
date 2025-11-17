@@ -54,3 +54,5 @@ export const useCartStore = create<CartStore>((set, get) => ({
     return items.reduce((acc, item) => acc + item.price * item.quantity, 0);
   },
 }));
+
+

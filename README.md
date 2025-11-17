@@ -104,7 +104,7 @@ Cette plateforme e-commerce est un projet portfolio complet démontrant les meil
 
 1. **Cloner le repository**
 ```bash
-git clone https://github.com/chettab-nazim/ecommerce-platform.git
+git clone https://github.com/NazimCHETTAB06/ecommerce-platform.git
 cd ecommerce-platform
 ```
 
@@ -477,8 +477,10 @@ MIT License - Voir [LICENSE](LICENSE)
 
 ## 📧 Contact
 
-- **Email:** chettab.nazim@example.com
-- **GitHub:** [@chettab-nazim](https://github.com/chettab-nazim)
-- **LinkedIn:** [CHETTAB Nazim](https://linkedin.com/in/chettab-nazim)
+- **Email:** n_chettab@estin.dz
+- **GitHub:** [@CHETTAB Nazim](https://github.com/NazimCHETTAB06)
+- **LinkedIn:** [Nazim CHETTAB](https://www.linkedin.com/in/nazim-chettab-40ba60369/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BOUKASpp4TGiW2feoaNHI%2FA%3D%3D)
 
 **Made with ❤️ by CHETTAB Nazim**
+
+

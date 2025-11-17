@@ -27,7 +27,7 @@ Plateforme e-commerce professionnelle complète développée avec Next.js 14, Ex
 
 > **Full-stack e-commerce platform** avec paiements Stripe, gestion d'inventaire et dashboard admin
 
-[![GitHub license](https://img.shields.io/github/license/chettab-nazim/ecommerce-platform)](https://github.com/chettab-nazim/ecommerce-platform/blob/main/LICENSE)
+[![GitHub license](https://img.shields.io/github/license/NazimCHETTAB06/ecommerce-platform)](https://github.com/NazimCHETTAB06/ecommerce-platform/blob/main/LICENSE)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org/)
 [![Docker Ready](https://img.shields.io/badge/docker-ready-blue)](https://www.docker.com/)
 [![TypeScript](https://img.shields.io/badge/typescript-5.3-blue)](https://www.typescriptlang.org/)
@@ -49,7 +49,7 @@ Plateforme e-commerce production-ready avec:
 
 ### Avec Docker (Recommandé)
 \`\`\`bash
-git clone https://github.com/chettab-nazim/ecommerce-platform.git
+git clone https://github.com/NazimCHETTAB06/ecommerce-platform.git
 cd ecommerce-platform
 cp .env.example .env.local
 docker-compose up -d
@@ -154,9 +154,9 @@ MIT - Libre d'utilisation. Voir [LICENSE](LICENSE)
 
 **CHETTAB Nazim** - Étudiant ESTIN
 
-- 📧 Email: chettab.nazim@example.com
-- 🐙 GitHub: [@chettab-nazim](https://github.com/chettab-nazim)
-- 💼 LinkedIn: [CHETTAB Nazim](https://linkedin.com/in/chettab-nazim)
+- 📧 Email: n_chettab@estin.dz
+- 🐙 GitHub: [@NazimCHETTAB06](https://github.com/NazimCHETTAB06)
+- 💼 LinkedIn: [CHETTAB Nazim](https://linkedin.com/in/NazimCHETTAB06)
 
 ---
 
@@ -183,7 +183,7 @@ Plateforme e-commerce full-stack production-ready avec Next.js 14, Express, Post
 Vous pouvez ajouter ce badge dans votre README:
 
 \`\`\`markdown
-[![CI/CD](https://github.com/chettab-nazim/ecommerce-platform/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/chettab-nazim/ecommerce-platform/actions)
+[![CI/CD](https://github.com/NazimCHETTAB06/ecommerce-platform/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/NazimCHETTAB06/ecommerce-platform/actions)
 \`\`\`
 
 ## Social Media
@@ -205,7 +205,7 @@ git init
 git add .
 git commit -m "Initial commit: E-commerce platform full-stack"
 git branch -M main
-git remote add origin https://github.com/chettab-nazim/ecommerce-platform.git
+git remote add origin https://github.com/NazimCHETTAB06/ecommerce-platform.git
 git push -u origin main
 
 # 3. (Optionnel) Protéger la branche main
@@ -230,3 +230,5 @@ STRIPE_SECRET_TEST=votre_clé
 ---
 
 **Template créé le 17 Novembre 2024**
+
+

@@ -9,7 +9,7 @@ Pour mettre en route la plateforme rapidement, utilisez Docker Compose:
 ### 2️⃣ Installation
 ```bash
 # Cloner
-git clone https://github.com/chettab-nazim/ecommerce-platform.git
+git clone https://github.com/NazimCHETTAB06/ecommerce-platform.git
 cd ecommerce-platform
 
 # Configurer
@@ -107,10 +107,12 @@ USER: client@ecommerce.com / user123
 ## Support & Contact
 
 **Développeur:** CHETTAB Nazim
-- 📧 Email: chettab.nazim@example.com
-- 🐙 GitHub: [@chettab-nazim](https://github.com/chettab-nazim)
-- 💼 LinkedIn: [CHETTAB Nazim](https://linkedin.com/in/chettab-nazim)
+- 📧 Email: n_chettab@estin.dz
+- 🐙 GitHub: [@NazimCHETTAB06](https://github.com/NazimCHETTAB06)
+- 💼 LinkedIn: [CHETTAB Nazim](https://linkedin.com/in/NazimCHETTAB06)
 
 ---
 
 **Bon développement! 🚀**
+
+

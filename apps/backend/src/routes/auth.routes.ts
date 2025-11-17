@@ -11,3 +11,5 @@ router.post("/register", authController.register);
 router.get("/profile", asyncHandler(authMiddleware), authController.getProfile);
 
 export default router;
+
+
